@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# Python package metadata
+*.egg-info/
+
+# Distribution / packaging
+build/
+dist/
+
+# macOS
+.DS_Store
